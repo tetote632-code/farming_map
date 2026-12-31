@@ -47,23 +47,23 @@ Ce dépôt centralise l'avancement du projet, la documentation, les signalements
 
 ### Installation (PC — lorsque la première version sera publiée)
 
-1. Téléchargez le fichier `.zip` depuis l'onglet [Releases](https://github.com/[votre-pseudo]/[nom-du-depot]/releases).
+1. Téléchargez le fichier `.zip` depuis l'onglet [Releases](https://github.com/tetote632-code/farming_map/releases).
 2. Placez l'archive directement (sans la décompresser) dans votre dossier de mods :
    `Documents\My Games\FarmingSimulator2025\mods\`
 3. Lancez Farming Simulator 25, créez une nouvelle partie et sélectionnez **Val des Dômes**.
 
 ### Signaler un bug ou proposer une idée
 
-Vous avez repéré un défaut de terrain, un problème de collision ou une erreur de route ? Ouvrez une issue dans l'onglet [Issues](https://github.com/[votre-pseudo]/[nom-du-depot]/issues) en précisant :
+Vous avez repéré un défaut de terrain, un problème de collision ou une erreur de route ? Ouvrez une issue dans l'onglet [Issues](https://github.com/tetote632-code/farming_map/issues) en précisant :
 - la version de la map ;
 - la localisation approximative sur la carte (coordonnées ou capture d'écran) ;
 - une courte description du problème (et le fichier `log.txt` si pertinent).
 
 ### Crédits & Licence
 
-- **Création / Mapping :** Tetote63 
+- **Création / Mapping :** tetote632-code
 - **Ressources tierces / Préfabs :** *(rien pour l'instant)*
-- **Licence :** Tous droits réservés (merci de ne pas redistribuer ou réuploader la map sans autorisation) .
+- **Licence :** Tous droits réservés (merci de ne pas redistribuer ou réuploader la map sans autorisation).
 
 ---
 
@@ -105,20 +105,20 @@ This repository hosts project progress, documentation, bug reports, and upcoming
 
 ### Installation (PC — once the first release is live)
 
-1. Download the `.zip` archive from the [Releases](https://github.com/[your-username]/[repo-name]/releases) tab.
+1. Download the `.zip` archive from the [Releases](https://github.com/tetote632-code/farming_map/releases) tab.
 2. Copy the `.zip` file directly (do not extract it) into your mods folder:
    `Documents\My Games\FarmingSimulator2025\mods\`
 3. Launch Farming Simulator 25, start a new savegame, and select **Val des Dômes**.
 
 ### Bug Reports & Feedback
 
-Found a terrain glitch, collision issue, or road error? Please open a ticket in [Issues](https://github.com/[your-username]/[repo-name]/issues) and include:
+Found a terrain glitch, collision issue, or road error? Please open a ticket in [Issues](https://github.com/tetote632-code/farming_map/issues) and include:
 - the map version;
 - the approximate location (coordinates or screenshot);
 - a short description of the issue (plus your `log.txt` if relevant).
 
 ### Credits & License
 
-- **Creator / Mapping:** Tetote63
+- **Creator / Mapping:** tetote632-code
 - **Third-party assets / Prefabs:** *(nothing right now)*
 - **License:** All rights reserved (please do not re-upload or redistribute without permission).
