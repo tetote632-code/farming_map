@@ -1,4 +1,4 @@
-# [Nom de la map] — Farming Simulator 25
+# Val des Dômes — Farming Simulator 25
 
 ![Farming Simulator 25](https://img.shields.io/badge/Game-Farming%20Simulator%2025-4caf50)
 ![Status](https://img.shields.io/badge/Status-In%20Development-orange)
@@ -13,7 +13,7 @@
 
 ### À propos
 
-**[Nom de la map]** est une carte française en cours de développement pour **Farming Simulator 25**. Elle propose une reproduction fidèle d'une partie du **Puy-de-Dôme (63, Auvergne-Rhône-Alpes)**, avec son relief, ses paysages et son ambiance rurale typique.
+**Val des Dômes** est une carte française en cours de développement pour **Farming Simulator 25**. Elle propose une reproduction fidèle d'une partie du **Puy-de-Dôme (63, Auvergne-Rhône-Alpes)**, avec son relief, ses paysages et son ambiance rurale typique.
 
 Ce dépôt centralise l'avancement du projet, la documentation, les signalements de bugs et les futures versions téléchargeables (via l'onglet *Releases*).
 
@@ -50,7 +50,7 @@ Ce dépôt centralise l'avancement du projet, la documentation, les signalements
 1. Téléchargez le fichier `.zip` depuis l'onglet [Releases](https://github.com/[votre-pseudo]/[nom-du-depot]/releases).
 2. Placez l'archive directement (sans la décompresser) dans votre dossier de mods :
    `Documents\My Games\FarmingSimulator2025\mods\`
-3. Lancez Farming Simulator 25, créez une nouvelle partie et sélectionnez **[Nom de la map]**.
+3. Lancez Farming Simulator 25, créez une nouvelle partie et sélectionnez **Val des Dômes**.
 
 ### Signaler un bug ou proposer une idée
 
@@ -61,9 +61,9 @@ Vous avez repéré un défaut de terrain, un problème de collision ou une erreu
 
 ### Crédits & Licence
 
-- **Création / Mapping :** [votre-pseudo]
-- **Ressources tierces / Préfabs :** *(à compléter avec les auteurs des assets utilisés)*
-- **Licence :** Tous droits réservés (merci de ne pas redistribuer ou réuploader la map sans autorisation) — *à adapter selon la licence choisie*.
+- **Création / Mapping :** Tetote63 
+- **Ressources tierces / Préfabs :** *(rien pour l'instant)*
+- **Licence :** Tous droits réservés (merci de ne pas redistribuer ou réuploader la map sans autorisation) .
 
 ---
 
@@ -71,7 +71,7 @@ Vous avez repéré un défaut de terrain, un problème de collision ou une erreu
 
 ### About
 
-**[Map Name]** is a French map currently in development for **Farming Simulator 25**. It is a faithful representation of a real-world area of the **Puy-de-Dôme department (Auvergne-Rhône-Alpes, France)**, capturing its terrain, scenery, and local agricultural atmosphere.
+**Val des Dômes** is a French map currently in development for **Farming Simulator 25**. It is a faithful representation of a real-world area of the **Puy-de-Dôme department (Auvergne-Rhône-Alpes, France)**, capturing its terrain, scenery, and local agricultural atmosphere.
 
 This repository hosts project progress, documentation, bug reports, and upcoming downloadable builds (via *Releases*).
 
@@ -108,7 +108,7 @@ This repository hosts project progress, documentation, bug reports, and upcoming
 1. Download the `.zip` archive from the [Releases](https://github.com/[your-username]/[repo-name]/releases) tab.
 2. Copy the `.zip` file directly (do not extract it) into your mods folder:
    `Documents\My Games\FarmingSimulator2025\mods\`
-3. Launch Farming Simulator 25, start a new savegame, and select **[Map Name]**.
+3. Launch Farming Simulator 25, start a new savegame, and select **Val des Dômes**.
 
 ### Bug Reports & Feedback
 
@@ -119,6 +119,6 @@ Found a terrain glitch, collision issue, or road error? Please open a ticket in 
 
 ### Credits & License
 
-- **Creator / Mapping:** [your-username]
-- **Third-party assets / Prefabs:** *(to be updated with original authors)*
-- **License:** All rights reserved (please do not re-upload or redistribute without permission) — *adjust as needed*.
+- **Creator / Mapping:** Tetote63
+- **Third-party assets / Prefabs:** *(nothing right now)*
+- **License:** All rights reserved (please do not re-upload or redistribute without permission).
